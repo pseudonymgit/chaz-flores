@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chaz Flores — Luxury Real Estate Agent</title>
+  <meta name="description" content="Exclusive properties and expert real estate guidance with Chaz Flores. Browse featured listings and find your dream home.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --brand: #23344c;
+      --brand-dark: #101722;
+      --accent-color: #997c45;
+      --bg: #f5f4f0;
+      --fg: #161d29;
+      --muted-fg: #5f6774;
+      --card-bg: #f8f7f5;
+      --border: #e3e0d4;
+    }
+    body {
+      font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+      background-color: var(--bg);
+      color: var(--fg);
+    }
+    h1, h2, h3, h4, .font-serif {
+      font-family: 'Playfair Display', serif;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .gradient-hero {
+      background: linear-gradient(135deg, var(--brand) 0%, var(--brand-dark) 50%, var(--accent-color) 100%);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="fixed top-0 w-full z-50 bg-[var(--bg)]/80 backdrop-blur-md border-b border-[var(--border)]">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="text-2xl font-bold tracking-tight font-serif" style="color: var(--brand);">Chaz Flores</div>
+      <nav class="hidden md:flex gap-8">
+        <a href="#listings" class="text-sm font-medium hover:opacity-80 transition" style="color: var(--muted-fg);">Listings</a>
+        <a href="#gallery" class="text-sm font-medium hover:opacity-80 transition" style="color: var(--muted-fg);">Gallery</a>
+        <a href="#about" class="text-sm font-medium hover:opacity-80 transition" style="color: var(--muted-fg);">About</a>
+        <a href="#contact" class="text-sm font-medium hover:opacity-80 transition" style="color: var(--muted-fg);">Contact</a>
+        <a href="/account" class="text-sm font-medium hover:opacity-80 transition" style="color: var(--muted-fg);">Account</a>
+      </nav>
+      <a href="#contact" class="px-6 py-2 rounded-lg text-sm font-medium hover:opacity-90 transition text-white" style="background-color: var(--brand);">
+        Get in Touch
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+      <div class="absolute inset-0 gradient-hero"></div>
+      <div class="absolute inset-0 opacity-20">
+        <div class="absolute inset-0" style="background-image: radial-gradient(circle at 20% 50%, rgba(255,255,255,0.1) 0%, transparent 50%), radial-gradient(circle at 80% 50%, rgba(255,255,255,0.08) 0%, transparent 50%);"></div>
+      </div>
+      <div class="relative z-10 max-w-5xl mx-auto px-6 text-center reveal visible">
+        <h1 class="text-6xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-white mb-6 font-serif leading-none">
+          Your Dream Home<br>Awaits
+        </h1>
+        <p class="text-lg md:text-xl text-white/90 mb-12 max-w-2xl mx-auto leading-relaxed">
+          Expert guidance through every step of your real estate journey. Luxury properties, exceptional service.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="#listings" class="bg-white text-[var(--brand)] px-8 py-4 rounded-xl text-lg font-semibold hover:scale-105 transition-transform">
+            View Listings
+          </a>
+          <a href="#contact" class="bg-white/10 backdrop-blur-sm text-white border-2 border-white/30 px-8 py-4 rounded-xl text-lg font-semibold hover:bg-white/20 transition">
+            Schedule Consultation
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Listings -->
+    <section id="listings" class="py-24 md:py-32" style="background-color: var(--bg);">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16 reveal">
+          <h2 class="text-4xl md:text-5xl font-bold tracking-tight mb-4 font-serif" style="color: var(--brand);">Featured Listings</h2>
+          <p class="text-lg" style="color: var(--muted-fg);">Curated selection of exceptional properties available now</p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+          <!-- Listing 1 -->
+          <div class="rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all hover:scale-105 reveal" style="background-color: var(--card-bg);">
+            <div class="aspect-[4/3] overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80" alt="Modern estate with pool" class="w-full h-full object-cover" loading="lazy">
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="px-3 py-1 rounded-full text-xs font-semibold text-white" style="background-color: var(--accent-color);">For Sale</span>
+                <span class="text-sm font-medium" style="color: var(--muted-fg);">Beverly Hills, CA</span>
+              </div>
+              <h3 class="text-xl font-bold mb-1 font-serif">Bel Air Estate</h3>
+              <p class="text-sm mb-3" style="color: var(--muted-fg);">7 bed | 9 bath | 8,200 sq ft</p>
+              <p class="text-2xl font-bold" style="color: var(--brand);">$12,500,000</p>
+            </div>
+          </div>
+
+          <!-- Listing 2 -->
+          <div class="rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all hover:scale-105 reveal" style="background-color: var(--card-bg);">
+            <div class="aspect-[4/3] overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="Modern luxury home" class="w-full h-full object-cover" loading="lazy">
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="px-3 py-1 rounded-full text-xs font-semibold text-white" style="background-color: var(--accent-color);">For Sale</span>
+                <span class="text-sm font-medium" style="color: var(--muted-fg);">Malibu, CA</span>
+              </div>
+              <h3 class="text-xl font-bold mb-1 font-serif">Oceanfront Villa</h3>
+              <p class="text-sm mb-3" style="color: var(--muted-fg);">5 bed | 6 bath | 5,400 sq ft</p>
+              <p class="text-2xl font-bold" style="color: var(--brand);">$8,950,000</p>
+            </div>
+          </div>
+
+          <!-- Listing 3 -->
+          <div class="rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all hover:scale-105 reveal" style="background-color: var(--card-bg);">
+            <div class="aspect-[4/3] overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80" alt="Luxury penthouse" class="w-full h-full object-cover" loading="lazy">
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="px-3 py-1 rounded-full text-xs font-semibold text-white" style="background-color: var(--accent-color);">For Sale</span>
+                <span class="text-sm font-medium" style="color: var(--muted-fg);">Manhattan, NY</span>
+              </div>
+              <h3 class="text-xl font-bold mb-1 font-serif">Central Park Penthouse</h3>
+              <p class="text-sm mb-3" style="color: var(--muted-fg);">4 bed | 5 bath | 3,800 sq ft</p>
+              <p class="text-2xl font-bold" style="color: var(--brand);">$6,200,000</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="py-24 md:py-32" style="background-color: #edebe4;">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16 reveal">
+          <h2 class="text-4xl md:text-5xl font-bold tracking-tight mb-4 font-serif" style="color: var(--brand);">Portfolio Gallery</h2>
+          <p class="text-lg" style="color: var(--muted-fg);">A showcase of exceptional properties I've helped clients find</p>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+          <div class="aspect-[3/4] rounded-2xl overflow-hidden reveal">
+            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&q=80" alt="Luxury home exterior" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+          </div>
+          <div class="aspect-[3/4] rounded-2xl overflow-hidden reveal">
+            <img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=600&q=80" alt="Modern living room" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+          </div>
+          <div class="aspect-[3/4] rounded-2xl overflow-hidden reveal">
+            <img src="https://images.unsplash.com/photo-1600607687644-c7c34b6f4040?w=600&q=80" alt="Luxury kitchen" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+          </div>
+          <div class="aspect-[3/4] rounded-2xl overflow-hidden reveal">
+            <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=600&q=80" alt="Stunning pool view" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-24 md:py-32" style="background-color: var(--bg);">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+          <div class="reveal">
+            <div class="rounded-2xl overflow-hidden shadow-xl">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=800&q=80" alt="Chaz Flores - Luxury Real Estate Agent" class="w-full h-auto object-cover">
+            </div>
+          </div>
+          <div class="reveal">
+            <h2 class="text-4xl md:text-5xl font-bold tracking-tight mb-6 font-serif" style="color: var(--brand);">Meet Chaz</h2>
+            <p class="text-lg leading-relaxed mb-6" style="color: var(--muted-fg);">
+              With over 15 years of experience in luxury real estate, I've helped hundreds of clients find their perfect home. My approach combines market expertise with personalized service to ensure every transaction exceeds expectations.
+            </p>
+            <p class="text-lg leading-relaxed mb-10" style="color: var(--muted-fg);">
+              Whether you're buying your first home or investing in premium properties, I'm here to guide you through every step of the journey.
+            </p>
+            <div class="grid grid-cols-3 gap-6 mb-10">
+              <div class="text-center">
+                <div class="text-3xl font-bold font-serif" style="color: var(--accent-color);">$250M+</div>
+                <div class="text-sm mt-1" style="color: var(--muted-fg);">Properties Sold</div>
+              </div>
+              <div class="text-center">
+                <div class="text-3xl font-bold font-serif" style="color: var(--accent-color);">500+</div>
+                <div class="text-sm mt-1" style="color: var(--muted-fg);">Happy Clients</div>
+              </div>
+              <div class="text-center">
+                <div class="text-3xl font-bold font-serif" style="color: var(--accent-color);">15+</div>
+                <div class="text-sm mt-1" style="color: var(--muted-fg);">Years Experience</div>
+              </div>
+            </div>
+            <a href="#contact" class="inline-block px-8 py-4 rounded-xl text-lg font-semibold text-white hover:opacity-90 transition" style="background-color: var(--brand);">
+              Let's Connect
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-24 md:py-32 relative overflow-hidden" style="background-color: var(--brand);">
+      <div class="absolute inset-0 opacity-10">
+        <div class="absolute inset-0" style="background-image: radial-gradient(circle at 80% 20%, rgba(153,124,69,0.4) 0%, transparent 50%);"></div>
+      </div>
+      <div class="relative z-10 max-w-4xl mx-auto px-6">
+        <div class="text-center mb-16 reveal">
+          <h2 class="text-4xl md:text-5xl font-bold tracking-tight mb-4 font-serif text-white">Let's Connect</h2>
+          <p class="text-lg text-white/80">Ready to find your dream property? Get in touch and let's start your real estate journey together.</p>
+        </div>
+        <div class="max-w-2xl mx-auto reveal" style="background-color: var(--card-bg);" class="rounded-2xl p-8 md:p-12 shadow-xl">
+          <form class="space-y-6 p-8 md:p-12 rounded-2xl shadow-xl" style="background-color: var(--card-bg);">
+            <div>
+              <label for="name" class="block text-sm font-medium mb-2" style="color: var(--fg);">Name <span class="text-red-500">*</span></label>
+              <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-lg border outline-none transition focus:border-[var(--brand)]" style="border-color: var(--border); background-color: var(--bg);">
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-medium mb-2" style="color: var(--fg);">Email <span class="text-red-500">*</span></label>
+              <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg border outline-none transition focus:border-[var(--brand)]" style="border-color: var(--border); background-color: var(--bg);">
+            </div>
+            <div>
+              <label for="phone" class="block text-sm font-medium mb-2" style="color: var(--fg);">Phone</label>
+              <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 rounded-lg border outline-none transition focus:border-[var(--brand)]" style="border-color: var(--border); background-color: var(--bg);">
+            </div>
+            <div>
+              <label for="message" class="block text-sm font-medium mb-2" style="color: var(--fg);">Message <span class="text-red-500">*</span></label>
+              <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 rounded-lg border outline-none transition focus:border-[var(--brand)] resize-none" style="border-color: var(--border); background-color: var(--bg);"></textarea>
+            </div>
+            <button type="submit" class="w-full py-4 rounded-xl text-lg font-semibold text-white hover:opacity-90 transition" style="background-color: var(--accent-color);">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer style="background-color: #101722;">
+    <div class="max-w-7xl mx-auto px-6 py-16">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-8 mb-12">
+        <div class="text-2xl font-bold tracking-tight text-white font-serif">Chaz Flores</div>
+        <nav class="flex flex-wrap justify-center gap-6">
+          <a href="#listings" class="text-sm font-medium text-white/60 hover:text-white transition">Listings</a>
+          <a href="#gallery" class="text-sm font-medium text-white/60 hover:text-white transition">Gallery</a>
+          <a href="#about" class="text-sm font-medium text-white/60 hover:text-white transition">About</a>
+          <a href="#contact" class="text-sm font-medium text-white/60 hover:text-white transition">Contact</a>
+        </nav>
+      </div>
+      <div class="border-t border-white/10 pt-8 text-center">
+        <p class="text-sm text-white/40">© 2026 Chaz Flores. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll reveal on intersection -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+      document.querySelectorAll('.reveal').forEach(function(el) {
+        observer.observe(el);
+      });
+    });
+  </script>
+
+</body>
+</html>
